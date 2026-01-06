@@ -1,0 +1,16 @@
+bin/
+# Compiled files
+bin/*.exe
+bin/*.dll
+
+# Assets (optional, safer)
+bin/*.wav
+bin/*.png
+bin/*.ttf
+
+# Build files
+*.o
+*.obj
+
+# Editor config
+.vscode/
