@@ -41,16 +41,45 @@ FlappyBird-SFML/
 
 ---
 
+---
+
 # 🚀 Download & Play
 
 The executable version of the game can be downloaded from:
 
-**📥 Google Drive**
+📥 **Google Drive**
 
-👉 **[Download Game from Google Drive]([https://drive.google.com/drive/folders/1NkGkQstQBVsOqzNlxbtbmRnZbgBHFdHsR?usp=sharing](https://drive.google.com/drive/folders/1nKGkQstQBVsOqzNlxtbmRnZbgBHFdHsR?usp=sharing))**
+👉 **[Download Flappy Bird (Windows)](https://drive.google.com/drive/folders/1nKGkQstQBVsOqzNlxtbmRnZbgBHFdHsR?usp=sharing)**
 
 ---
 
+# ▶️ How to Run
+
+Since this game is not digitally signed, Windows SmartScreen may display a security warning.
+
+Follow these steps:
+
+1. Download and extract the game files.
+2. Double-click the **.exe** file.
+3. If Windows displays **"Windows protected your PC"**, click **More info**.
+4. Click **Run anyway**.
+5. Enjoy the game!
+
+> **Note:** This warning appears because the application is not digitally code-signed. The executable is safe if downloaded from the official Google Drive link above.
+
+# ▶️ How to Run
+
+Since this game is not digitally signed, Windows SmartScreen may display a security warning.
+
+Follow these steps:
+
+1. Download and extract the game files.
+2. Double-click the **.exe** file.
+3. If Windows displays **"Windows protected your PC"**, click **More info**.
+4. Click **Run anyway**.
+5. Enjoy the game!
+
+> **Note:** This warning appears because the application is not digitally code-signed. The executable is safe if downloaded from the official Google Drive link above.
 # ▶️ How to Run
 
 Since this game is not digitally signed, Windows SmartScreen may display a security warning.
