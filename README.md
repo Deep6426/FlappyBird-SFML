@@ -47,7 +47,7 @@ The executable version of the game can be downloaded from:
 
 **📥 Google Drive**
 
-👉 **[Download Game from Google Drive](https://drive.google.com/drive/folders/1NkGkQstQBVsOqzNlxbtbmRnZbgBHFdHsR?usp=sharing)**
+👉 **[Download Game from Google Drive]([https://drive.google.com/drive/folders/1NkGkQstQBVsOqzNlxbtbmRnZbgBHFdHsR?usp=sharing](https://drive.google.com/drive/folders/1nKGkQstQBVsOqzNlxtbmRnZbgBHFdHsR?usp=sharing))**
 
 ---
 
