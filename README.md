@@ -1,4 +1,4 @@
-# 🐦 Flappy Bird SFML
+#  Flappy Bird SFML
 
 A modern clone of the classic **Flappy Bird** game built using **C++** and **SFML**.
 
@@ -6,7 +6,7 @@ This project recreates the original gameplay while adding several enhancements s
 
 ---
 
-## 🎮 Features
+##  Features
 
 - Smooth Flappy Bird gameplay
 - Dynamic difficulty (pipes speed up as score increases)
@@ -20,7 +20,7 @@ This project recreates the original gameplay while adding several enhancements s
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Language:** C++
 - **Graphics & Audio Library:** SFML
@@ -28,7 +28,7 @@ This project recreates the original gameplay while adding several enhancements s
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 FlappyBird-SFML/
@@ -43,17 +43,17 @@ FlappyBird-SFML/
 
 ---
 
-# 🚀 Download & Play
+#  Download & Play
 
 The executable version of the game can be downloaded from:
 
-📥 **Google Drive**
+ **Google Drive**
 
-👉 **[Download Flappy Bird (Windows)](https://drive.google.com/drive/folders/1nKGkQstQBVsOqzNlxtbmRnZbgBHFdHsR?usp=sharing)**
+ **[Download Flappy Bird (Windows)](https://drive.google.com/drive/folders/1nKGkQstQBVsOqzNlxtbmRnZbgBHFdHsR?usp=sharing)**
 
 ---
 
-# ▶️ How to Run
+#  How to Run
 
 Since this game is not digitally signed, Windows SmartScreen may display a security warning.
 
@@ -67,7 +67,7 @@ Follow these steps:
 
 > **Note:** This warning appears because the application is not digitally code-signed. The executable is safe if downloaded from the official Google Drive link above.
 
-# ▶️ How to Run
+#  How to Run
 
 Since this game is not digitally signed, Windows SmartScreen may display a security warning.
 
@@ -80,7 +80,7 @@ Follow these steps:
 5. Enjoy the game!
 
 > **Note:** This warning appears because the application is not digitally code-signed. The executable is safe if downloaded from the official Google Drive link above.
-# ▶️ How to Run
+#  How to Run
 
 Since this game is not digitally signed, Windows SmartScreen may display a security warning.
 
@@ -97,7 +97,7 @@ Follow these steps:
 
 ---
 
-## 🎮 Controls
+##  Controls
 
 | Key | Action |
 |------|--------|
@@ -109,7 +109,7 @@ Follow these steps:
 
 
 
-## 🎯 Gameplay Objective
+##  Gameplay Objective
 
 - Avoid the pipes.
 - Pass through the gaps to earn points.
@@ -118,7 +118,7 @@ Follow these steps:
 
 ---
 
-## ⚙️ Future Improvements
+##  Future Improvements
 
 - Multiple bird skins
 - Animated sprites
@@ -129,7 +129,7 @@ Follow these steps:
 
 ---
 
-## 📚 Libraries Used
+##  Libraries Used
 
 - SFML Graphics
 - SFML Window
@@ -138,7 +138,7 @@ Follow these steps:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Diptanshu Raut**
 
